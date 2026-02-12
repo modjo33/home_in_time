@@ -1,0 +1,158 @@
+<% content_for(:title, "Estimation Immobilière Gratuite — Home In Time") %>
+<% content_for(:description, "Vendez rapidement au juste prix. Nos experts analysent le marché pour fixer un prix net vendeur en adéquation avec votre quartier.") %>
+<%# ============================================================
+    HERO
+    ============================================================ %>
+<section class="relative pt-32 pb-20 bg-[#0a0a0a] overflow-hidden">
+  <div class="absolute inset-0 opacity-[0.03]">
+    <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="hero-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+          <path d="M 60 0 L 0 0 0 60" fill="none" stroke="white" stroke-width="0.5"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#hero-grid)"/>
+    </svg>
+  </div>
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-px h-20 bg-gradient-to-b from-transparent via-[#c9a84c]/40 to-transparent"></div>
+
+  <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <p class="reveal text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Devis gratuit</p>
+    <h1 class="reveal font-display text-3xl sm:text-4xl lg:text-5xl text-white leading-tight">Transaction immobilière</h1>
+    <div class="reveal mt-6 gold-line mx-auto"></div>
+    <p class="reveal mt-6 text-lg text-white/60 font-light">Estimez votre bien gratuitement et vendez au meilleur prix</p>
+  </div>
+</section>
+
+<%# ============================================================
+    SECTION INFORMATIVE
+    ============================================================ %>
+<section class="py-24 sm:py-32 bg-[#111827]">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal">
+      <div class="flex items-center gap-4 mb-6">
+        <div class="w-10 h-10 border border-[#c9a84c]/30 flex items-center justify-center">
+          <svg class="h-5 w-5 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z"/>
+          </svg>
+        </div>
+        <h2 class="font-display text-2xl text-white">Vendre rapidement au juste prix</h2>
+      </div>
+      <p class="text-[#9ca3af] leading-relaxed">
+        Afin de définir votre stratégie de vente, nos experts vous renseigneront sur les biens immobiliers vendus dans votre quartier durant les 36 derniers mois. L'objectif est que vous puissiez fixer un prix net vendeur en adéquation avec le marché et ainsi, vendre au meilleur prix.
+      </p>
+    </div>
+  </div>
+</section>
+
+<%# ============================================================
+    FORMULAIRE
+    ============================================================ %>
+<section class="py-24 sm:py-32 bg-[#0a0a0a]">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal text-center mb-12">
+      <p class="text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Formulaire</p>
+      <h2 class="font-display text-3xl text-white">Demander une estimation gratuite</h2>
+      <div class="mt-6 gold-line mx-auto"></div>
+    </div>
+
+    <div class="reveal bg-[#111827] border border-white/5 p-8 sm:p-12">
+      <%= form_with model: @devis_request, url: devis_create_path, class: "space-y-6" do |f| %>
+        <%= f.hidden_field :type_devis %>
+
+        <% if @devis_request.errors.any? %>
+          <div class="bg-red-500/10 border border-red-500/30 p-4">
+            <div class="flex items-center gap-2 text-red-400 font-medium mb-2 text-sm">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z"/>
+              </svg>
+              Veuillez corriger les erreurs suivantes :
+            </div>
+            <ul class="list-disc pl-5 text-sm text-red-400/80 space-y-1">
+              <% @devis_request.errors.full_messages.each do |msg| %>
+                <li><%= msg %></li>
+              <% end %>
+            </ul>
+          </div>
+        <% end %>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <%= f.label :nom, class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.text_field :nom, required: true, placeholder: "Votre nom",
+                class: "w-full bg-[#0a0a0a] border text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors #{@devis_request.errors[:nom].any? ? 'border-red-500/50' : 'border-white/10'}" %>
+          </div>
+          <div>
+            <%= f.label :prenom, "Prénom", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.text_field :prenom, required: true, placeholder: "Votre prénom",
+                class: "w-full bg-[#0a0a0a] border text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors #{@devis_request.errors[:prenom].any? ? 'border-red-500/50' : 'border-white/10'}" %>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <%= f.label :email, class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.email_field :email, required: true, placeholder: "votre@email.com",
+                class: "w-full bg-[#0a0a0a] border text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors #{@devis_request.errors[:email].any? ? 'border-red-500/50' : 'border-white/10'}" %>
+          </div>
+          <div>
+            <%= f.label :telephone, "Téléphone", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.telephone_field :telephone, required: true, placeholder: "06 12 34 56 78",
+                class: "w-full bg-[#0a0a0a] border text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors #{@devis_request.errors[:telephone].any? ? 'border-red-500/50' : 'border-white/10'}" %>
+          </div>
+        </div>
+
+        <div>
+          <%= f.label :adresse_copropriete, "Adresse du bien", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+          <%= f.text_field :adresse_copropriete, required: true, placeholder: "12 Rue de la Paix, 75002 Paris",
+              class: "w-full bg-[#0a0a0a] border text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors #{@devis_request.errors[:adresse_copropriete].any? ? 'border-red-500/50' : 'border-white/10'}" %>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <%= f.label :type_bien, "Type de bien", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.select :type_bien,
+                options_for_select(DevisRequest::TYPES_BIEN_TRANSACTION.map { |t| [t, t] }, @devis_request.type_bien),
+                { include_blank: "Sélectionnez" },
+                class: "w-full bg-[#0a0a0a] border border-white/10 text-white text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors" %>
+          </div>
+          <div>
+            <%= f.label :surface, "Surface habitable", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.text_field :surface, placeholder: "Ex : 65 m²",
+                class: "w-full bg-[#0a0a0a] border border-white/10 text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors" %>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-6">
+          <div>
+            <%= f.label :nombre_pieces, "Nombre de pièces", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.text_field :nombre_pieces, placeholder: "Ex : 3",
+                class: "w-full bg-[#0a0a0a] border border-white/10 text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors" %>
+          </div>
+          <div>
+            <%= f.label :etage, "Étage", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.text_field :etage, placeholder: "Ex : 3ème",
+                class: "w-full bg-[#0a0a0a] border border-white/10 text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors" %>
+          </div>
+          <div>
+            <%= f.label :prix_souhaite, "Prix souhaité", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.text_field :prix_souhaite, placeholder: "Ex : 250 000 €",
+                class: "w-full bg-[#0a0a0a] border border-white/10 text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors" %>
+          </div>
+        </div>
+
+        <div>
+          <%= f.label :message, "Informations complémentaires", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+          <%= f.text_area :message, rows: 5, placeholder: "Décrivez votre bien, son état, ses atouts...",
+              class: "w-full bg-[#0a0a0a] border border-white/10 text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors" %>
+        </div>
+
+        <div class="pt-2">
+          <%= f.submit "Envoyer ma demande", class: "btn-gold cursor-pointer inline-flex items-center justify-center gap-2 px-10 py-4 rounded-none text-sm tracking-widest uppercase" %>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<%= render "devis/contact_block" %>

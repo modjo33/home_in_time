@@ -1,0 +1,143 @@
+<% type_label = case @devis_request.type_devis
+  when "syndic" then "Syndic de copropriété"
+  when "gestion_locative" then "Gestion locative"
+  when "transaction" then "Transaction immobilière"
+  end %>
+
+<h2>Nouvelle demande de devis &mdash; <%= type_label %></h2>
+
+<table style="border-collapse: collapse; width: 100%; max-width: 600px;">
+  <%# Champs communs %>
+  <tr>
+    <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Type</td>
+    <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= type_label %></td>
+  </tr>
+  <tr>
+    <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Nom</td>
+    <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.nom %></td>
+  </tr>
+  <tr>
+    <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Prénom</td>
+    <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.prenom %></td>
+  </tr>
+  <tr>
+    <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Email</td>
+    <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.email %></td>
+  </tr>
+  <tr>
+    <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Téléphone</td>
+    <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.telephone %></td>
+  </tr>
+
+  <%# Champs spécifiques Syndic %>
+  <% if @devis_request.type_devis == "syndic" %>
+    <% if @devis_request.qualite.present? %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Qualité</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.qualite %></td>
+    </tr>
+    <% end %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Adresse copropriété</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.adresse_copropriete %></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Nombre de lots</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.nombre_lots %></td>
+    </tr>
+    <% if @devis_request.date_ag.present? %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Date AG</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.date_ag.strftime("%d/%m/%Y") %></td>
+    </tr>
+    <% end %>
+    <% if @devis_request.motif_devis.present? %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Motif</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.motif_devis %></td>
+    </tr>
+    <% end %>
+  <% end %>
+
+  <%# Champs spécifiques Gestion locative %>
+  <% if @devis_request.type_devis == "gestion_locative" %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Adresse du bien</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.adresse_copropriete %></td>
+    </tr>
+    <% if @devis_request.type_bien.present? %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Type de bien</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.type_bien %></td>
+    </tr>
+    <% end %>
+    <% if @devis_request.surface.present? %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Surface</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.surface %></td>
+    </tr>
+    <% end %>
+    <% if @devis_request.loyer_estime.present? %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Loyer estimé</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.loyer_estime %></td>
+    </tr>
+    <% end %>
+    <% if @devis_request.nombre_lots.present? %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Nombre de biens</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.nombre_lots %></td>
+    </tr>
+    <% end %>
+  <% end %>
+
+  <%# Champs spécifiques Transaction %>
+  <% if @devis_request.type_devis == "transaction" %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Adresse du bien</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.adresse_copropriete %></td>
+    </tr>
+    <% if @devis_request.type_bien.present? %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Type de bien</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.type_bien %></td>
+    </tr>
+    <% end %>
+    <% if @devis_request.surface.present? %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Surface</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.surface %></td>
+    </tr>
+    <% end %>
+    <% if @devis_request.nombre_pieces.present? %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Nombre de pièces</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.nombre_pieces %></td>
+    </tr>
+    <% end %>
+    <% if @devis_request.etage.present? %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Étage</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.etage %></td>
+    </tr>
+    <% end %>
+    <% if @devis_request.prix_souhaite.present? %>
+    <tr>
+      <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Prix souhaité</td>
+      <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @devis_request.prix_souhaite %></td>
+    </tr>
+    <% end %>
+  <% end %>
+
+  <%# Informations complémentaires (tous types) %>
+  <% if @devis_request.message.present? %>
+  <tr>
+    <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Informations complémentaires</td>
+    <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= simple_format(@devis_request.message) %></td>
+  </tr>
+  <% end %>
+</table>
+
+<p style="margin-top: 16px; color: #666; font-size: 14px;">
+  Demande reçue le <%= @devis_request.created_at.strftime("%d/%m/%Y à %Hh%M") %>
+</p>

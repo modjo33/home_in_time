@@ -1,0 +1,32 @@
+<h2>Nouveau message de contact</h2>
+
+<table style="border-collapse: collapse; width: 100%; max-width: 600px;">
+  <tr>
+    <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Nom</td>
+    <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @contact_message.nom %></td>
+  </tr>
+  <tr>
+    <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Email</td>
+    <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @contact_message.email %></td>
+  </tr>
+  <% if @contact_message.telephone.present? %>
+  <tr>
+    <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Téléphone</td>
+    <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @contact_message.telephone %></td>
+  </tr>
+  <% end %>
+  <% if @contact_message.sujet.present? %>
+  <tr>
+    <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Sujet</td>
+    <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= @contact_message.sujet %></td>
+  </tr>
+  <% end %>
+  <tr>
+    <td style="padding: 8px 12px; border: 1px solid #ddd; font-weight: bold; background: #f5f5f5;">Message</td>
+    <td style="padding: 8px 12px; border: 1px solid #ddd;"><%= simple_format(@contact_message.message) %></td>
+  </tr>
+</table>
+
+<p style="margin-top: 16px; color: #666; font-size: 14px;">
+  Message reçu le <%= @contact_message.created_at.strftime("%d/%m/%Y à %Hh%M") %>
+</p>

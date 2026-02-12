@@ -1,0 +1,254 @@
+<% content_for(:title, "Nos Prestations Syndic de Copropriété — Home In Time") %>
+<% content_for(:description, "Gestion administrative, financière et technique de votre copropriété. Jusqu'à 6 visites gratuites par an, mise en concurrence des prestataires, réponse sous 24h.") %>
+<%# ============================================================
+    1. HERO SECTION (bandeau compact)
+    ============================================================ %>
+<section class="relative pt-32 pb-20 bg-[#0a0a0a] overflow-hidden">
+  <div class="absolute inset-0 opacity-[0.03]">
+    <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="hero-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+          <path d="M 60 0 L 0 0 0 60" fill="none" stroke="white" stroke-width="0.5"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#hero-grid)"/>
+    </svg>
+  </div>
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-px h-20 bg-gradient-to-b from-transparent via-[#c9a84c]/40 to-transparent"></div>
+
+  <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <p class="reveal text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Prestations</p>
+    <h1 class="reveal font-display text-4xl sm:text-5xl text-white leading-tight">
+      Syndic de copropriété
+    </h1>
+    <div class="reveal mt-6 gold-line mx-auto"></div>
+    <p class="reveal mt-6 text-lg text-white/60 font-light">
+      Une gestion professionnelle, réactive et transparente de votre copropriété
+    </p>
+  </div>
+</section>
+
+<%# ============================================================
+    2. SECTION "NOS MISSIONS"
+    ============================================================ %>
+<section class="py-24 sm:py-32 bg-[#111827]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal text-center mb-16">
+      <p class="text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Nos missions</p>
+      <h2 class="font-display text-3xl sm:text-4xl text-white">Ce que nous faisons pour vous</h2>
+      <div class="mt-6 gold-line mx-auto"></div>
+      <p class="mt-6 text-[#9ca3af] max-w-2xl mx-auto">
+        En tant que syndic de copropriété, nous assurons l'ensemble des missions nécessaires au bon fonctionnement de votre immeuble.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8 stagger">
+      <%# Gestion administrative %>
+      <div class="bg-[#0a0a0a] border border-white/5 p-8 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-10 h-10 border border-[#c9a84c]/30 flex items-center justify-center">
+            <svg class="h-5 w-5 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/>
+            </svg>
+          </div>
+          <h3 class="font-display text-xl text-white">Gestion administrative</h3>
+        </div>
+        <ul class="space-y-3 text-[#9ca3af] text-sm">
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Convocation et tenue des assemblées générales
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Rédaction et diffusion des procès-verbaux
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Gestion des mutations et des archives
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Mise à jour du règlement de copropriété
+          </li>
+        </ul>
+      </div>
+
+      <%# Gestion financière %>
+      <div class="bg-[#0a0a0a] border border-white/5 p-8 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-10 h-10 border border-[#c9a84c]/30 flex items-center justify-center">
+            <svg class="h-5 w-5 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z"/>
+            </svg>
+          </div>
+          <h3 class="font-display text-xl text-white">Gestion financière</h3>
+        </div>
+        <ul class="space-y-3 text-[#9ca3af] text-sm">
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Établissement et suivi du budget prévisionnel
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Appel des charges et recouvrement
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Gestion de la trésorerie et des comptes
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Suivi des impayés et procédures de recouvrement
+          </li>
+        </ul>
+      </div>
+
+      <%# Gestion technique %>
+      <div class="bg-[#0a0a0a] border border-white/5 p-8 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-10 h-10 border border-[#c9a84c]/30 flex items-center justify-center">
+            <svg class="h-5 w-5 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17l-5.176 3.362 1.528-5.903L2.614 8.71l6.082-.475L11.42 2.75l2.724 5.485 6.082.475-4.608 3.919 1.528 5.903-5.176-3.362z"/>
+            </svg>
+          </div>
+          <h3 class="font-display text-xl text-white">Gestion technique</h3>
+        </div>
+        <ul class="space-y-3 text-[#9ca3af] text-sm">
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Suivi de l'entretien courant de l'immeuble
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Gestion des sinistres et des urgences
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Planification et suivi des travaux
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Mise en concurrence des prestataires et fournisseurs
+          </li>
+        </ul>
+      </div>
+
+      <%# Conseil et accompagnement %>
+      <div class="bg-[#0a0a0a] border border-white/5 p-8 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-10 h-10 border border-[#c9a84c]/30 flex items-center justify-center">
+            <svg class="h-5 w-5 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18"/>
+            </svg>
+          </div>
+          <h3 class="font-display text-xl text-white">Conseil et accompagnement</h3>
+        </div>
+        <ul class="space-y-3 text-[#9ca3af] text-sm">
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Conseil juridique et réglementaire
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Accompagnement dans les projets de rénovation énergétique
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Veille réglementaire
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Médiation en cas de conflits entre copropriétaires
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ============================================================
+    3. SECTION "NOS ENGAGEMENTS"
+    ============================================================ %>
+<section class="py-24 sm:py-32 bg-[#0a0a0a]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal text-center mb-16">
+      <p class="text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Engagements</p>
+      <h2 class="font-display text-3xl sm:text-4xl text-white">Nos engagements</h2>
+      <div class="mt-6 gold-line mx-auto"></div>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto stagger">
+      <div class="flex items-start gap-4 bg-[#111827] border border-white/5 p-6 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="flex-shrink-0 w-10 h-10 bg-[#c9a84c] flex items-center justify-center text-[#0a0a0a] font-bold text-sm">6</div>
+        <div>
+          <h3 class="font-display text-white mb-1">Visites incluses</h3>
+          <p class="text-sm text-[#9ca3af]">Jusqu'à 6 visites gratuites par an incluses dans le forfait</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4 bg-[#111827] border border-white/5 p-6 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="flex-shrink-0 w-10 h-10 bg-[#c9a84c] flex items-center justify-center">
+          <svg class="h-5 w-5 text-[#0a0a0a]" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-display text-white mb-1">Réactivité</h3>
+          <p class="text-sm text-[#9ca3af]">Réponse sous 24h à toute demande</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4 bg-[#111827] border border-white/5 p-6 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="flex-shrink-0 w-10 h-10 bg-[#c9a84c] flex items-center justify-center">
+          <svg class="h-5 w-5 text-[#0a0a0a]" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-display text-white mb-1">Transparence</h3>
+          <p class="text-sm text-[#9ca3af]">Transparence totale sur les honoraires et les comptes</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4 bg-[#111827] border border-white/5 p-6 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="flex-shrink-0 w-10 h-10 bg-[#c9a84c] flex items-center justify-center">
+          <svg class="h-5 w-5 text-[#0a0a0a]" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-display text-white mb-1">Interlocuteur dédié</h3>
+          <p class="text-sm text-[#9ca3af]">Un interlocuteur dédié pour chaque copropriété</p>
+        </div>
+      </div>
+
+      <div class="flex items-start gap-4 bg-[#111827] border border-white/5 p-6 sm:col-span-2 lg:col-span-1 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="flex-shrink-0 w-10 h-10 bg-[#c9a84c] flex items-center justify-center">
+          <svg class="h-5 w-5 text-[#0a0a0a]" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 class="font-display text-white mb-1">Mise en concurrence</h3>
+          <p class="text-sm text-[#9ca3af]">Mise en concurrence systématique des prestataires</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ============================================================
+    4. CTA FINAL
+    ============================================================ %>
+<section class="reveal py-20 sm:py-24 bg-[#c9a84c]">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="font-display text-3xl sm:text-4xl text-[#0a0a0a]">Prêt à changer de syndic ?</h2>
+    <p class="mt-4 text-[#0a0a0a]/70 text-lg">
+      Obtenez une proposition de contrat personnalisée sous 48h, sans engagement.
+    </p>
+    <%= link_to devis_syndic_path, class: "mt-10 inline-flex items-center gap-3 bg-[#0a0a0a] text-white px-10 py-4 rounded-none text-sm tracking-widest uppercase hover:bg-[#111827] transition-colors duration-300" do %>
+      Demander une proposition gratuite
+      <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+    <% end %>
+  </div>
+</section>

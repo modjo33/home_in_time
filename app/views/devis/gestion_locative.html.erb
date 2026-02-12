@@ -1,0 +1,239 @@
+<% content_for(:title, "Devis Gestion Locative — Home In Time") %>
+<% content_for(:description, "Confiez la gestion de vos biens locatifs à Home In Time. Comptabilité, gestion technique et contentieux pour les propriétaires bailleurs.") %>
+<%# ============================================================
+    HERO
+    ============================================================ %>
+<section class="relative pt-32 pb-20 bg-[#0a0a0a] overflow-hidden">
+  <div class="absolute inset-0 opacity-[0.03]">
+    <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="hero-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+          <path d="M 60 0 L 0 0 0 60" fill="none" stroke="white" stroke-width="0.5"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#hero-grid)"/>
+    </svg>
+  </div>
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-px h-20 bg-gradient-to-b from-transparent via-[#c9a84c]/40 to-transparent"></div>
+
+  <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <p class="reveal text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Devis gratuit</p>
+    <h1 class="reveal font-display text-3xl sm:text-4xl lg:text-5xl text-white leading-tight">Gestion locative</h1>
+    <div class="reveal mt-6 gold-line mx-auto"></div>
+    <p class="reveal mt-6 text-lg text-white/60 font-light">Confiez-nous la gestion de vos biens en toute sérénité</p>
+  </div>
+</section>
+
+<%# ============================================================
+    PRESTATIONS INCLUSES
+    ============================================================ %>
+<section class="py-24 sm:py-32 bg-[#111827]">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal text-center mb-16">
+      <p class="text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Nos prestations</p>
+      <h2 class="font-display text-3xl text-white">Ce que comprend notre gestion locative</h2>
+      <div class="mt-6 gold-line mx-auto"></div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8 stagger">
+      <%# Comptabilité %>
+      <div class="bg-[#0a0a0a] border border-white/5 p-8 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="w-10 h-10 border border-[#c9a84c]/30 flex items-center justify-center mb-6">
+          <svg class="h-5 w-5 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z"/>
+          </svg>
+        </div>
+        <h3 class="font-display text-xl text-white mb-4">Comptabilité</h3>
+        <ul class="space-y-3 text-[#9ca3af] text-sm">
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Appel de loyer
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Envoi des avis d'échéance et quittances au locataire
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Encaissement du loyer
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Paiement des loyers au bailleur
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Compte rendu de gérance
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Régularisation des charges locatives
+          </li>
+        </ul>
+      </div>
+
+      <%# Gestion %>
+      <div class="bg-[#0a0a0a] border border-white/5 p-8 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="w-10 h-10 border border-[#c9a84c]/30 flex items-center justify-center mb-6">
+          <svg class="h-5 w-5 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17l-5.176 3.362 1.528-5.903L2.614 8.71l6.082-.475L11.42 2.75l2.724 5.485 6.082.475-4.608 3.919 1.528 5.903-5.176-3.362z"/>
+          </svg>
+        </div>
+        <h3 class="font-display text-xl text-white mb-4">Gestion</h3>
+        <ul class="space-y-3 text-[#9ca3af] text-sm">
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Établissement des devis de réparation
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Information au propriétaire des interventions à réaliser
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Révision annuelle du loyer
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Vérification du bon déroulement des travaux
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Envoi des entreprises en dépannage
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Réception des travaux
+          </li>
+        </ul>
+      </div>
+
+      <%# Contentieux %>
+      <div class="bg-[#0a0a0a] border border-white/5 p-8 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="w-10 h-10 border border-[#c9a84c]/30 flex items-center justify-center mb-6">
+          <svg class="h-5 w-5 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0-10.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/>
+          </svg>
+        </div>
+        <h3 class="font-display text-xl text-white mb-4">Contentieux</h3>
+        <ul class="space-y-3 text-[#9ca3af] text-sm">
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Relance des paiements auprès des locataires
+          </li>
+          <li class="flex items-start gap-3">
+            <div class="mt-2 w-4 h-px bg-[#c9a84c] flex-shrink-0"></div>
+            Assignation devant toutes juridictions pour recouvrement
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ============================================================
+    FORMULAIRE
+    ============================================================ %>
+<section class="py-24 sm:py-32 bg-[#0a0a0a]">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal text-center mb-12">
+      <p class="text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Formulaire</p>
+      <h2 class="font-display text-3xl text-white">Demander un devis gestion locative</h2>
+      <div class="mt-6 gold-line mx-auto"></div>
+    </div>
+
+    <div class="reveal bg-[#111827] border border-white/5 p-8 sm:p-12">
+      <%= form_with model: @devis_request, url: devis_create_path, class: "space-y-6" do |f| %>
+        <%= f.hidden_field :type_devis %>
+
+        <% if @devis_request.errors.any? %>
+          <div class="bg-red-500/10 border border-red-500/30 p-4">
+            <div class="flex items-center gap-2 text-red-400 font-medium mb-2 text-sm">
+              <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z"/>
+              </svg>
+              Veuillez corriger les erreurs suivantes :
+            </div>
+            <ul class="list-disc pl-5 text-sm text-red-400/80 space-y-1">
+              <% @devis_request.errors.full_messages.each do |msg| %>
+                <li><%= msg %></li>
+              <% end %>
+            </ul>
+          </div>
+        <% end %>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <%= f.label :nom, class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.text_field :nom, required: true, placeholder: "Votre nom",
+                class: "w-full bg-[#0a0a0a] border text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors #{@devis_request.errors[:nom].any? ? 'border-red-500/50' : 'border-white/10'}" %>
+          </div>
+          <div>
+            <%= f.label :prenom, "Prénom", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.text_field :prenom, required: true, placeholder: "Votre prénom",
+                class: "w-full bg-[#0a0a0a] border text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors #{@devis_request.errors[:prenom].any? ? 'border-red-500/50' : 'border-white/10'}" %>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <%= f.label :email, class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.email_field :email, required: true, placeholder: "votre@email.com",
+                class: "w-full bg-[#0a0a0a] border text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors #{@devis_request.errors[:email].any? ? 'border-red-500/50' : 'border-white/10'}" %>
+          </div>
+          <div>
+            <%= f.label :telephone, "Téléphone", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.telephone_field :telephone, required: true, placeholder: "06 12 34 56 78",
+                class: "w-full bg-[#0a0a0a] border text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors #{@devis_request.errors[:telephone].any? ? 'border-red-500/50' : 'border-white/10'}" %>
+          </div>
+        </div>
+
+        <div>
+          <%= f.label :adresse_copropriete, "Adresse du bien", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+          <%= f.text_field :adresse_copropriete, required: true, placeholder: "12 Rue de la Paix, 75002 Paris",
+              class: "w-full bg-[#0a0a0a] border text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors #{@devis_request.errors[:adresse_copropriete].any? ? 'border-red-500/50' : 'border-white/10'}" %>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <%= f.label :type_bien, "Type de bien", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.select :type_bien,
+                options_for_select(DevisRequest::TYPES_BIEN_GESTION.map { |t| [t, t] }, @devis_request.type_bien),
+                { include_blank: "Sélectionnez" },
+                class: "w-full bg-[#0a0a0a] border border-white/10 text-white text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors" %>
+          </div>
+          <div>
+            <%= f.label :surface, "Surface habitable", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.text_field :surface, placeholder: "Ex : 65 m²",
+                class: "w-full bg-[#0a0a0a] border border-white/10 text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors" %>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <%= f.label :loyer_estime, "Loyer actuel ou estimé", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.text_field :loyer_estime, placeholder: "Ex : 850 €/mois",
+                class: "w-full bg-[#0a0a0a] border border-white/10 text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors" %>
+          </div>
+          <div>
+            <%= f.label :nombre_lots, "Nombre de biens à gérer", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+            <%= f.number_field :nombre_lots, min: 1, placeholder: "Ex : 3",
+                class: "w-full bg-[#0a0a0a] border border-white/10 text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors" %>
+          </div>
+        </div>
+
+        <div>
+          <%= f.label :message, "Informations complémentaires", class: "block text-xs tracking-widest uppercase text-[#9ca3af] mb-2" %>
+          <%= f.text_area :message, rows: 5, placeholder: "Décrivez votre besoin ou posez-nous vos questions...",
+              class: "w-full bg-[#0a0a0a] border border-white/10 text-white placeholder-white/30 text-sm px-4 py-3.5 focus:border-[#c9a84c] focus:ring-1 focus:ring-[#c9a84c] focus:outline-none transition-colors" %>
+        </div>
+
+        <div class="pt-2">
+          <%= f.submit "Envoyer ma demande", class: "btn-gold cursor-pointer inline-flex items-center justify-center gap-2 px-10 py-4 rounded-none text-sm tracking-widest uppercase" %>
+        </div>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<%= render "devis/contact_block" %>

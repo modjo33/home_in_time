@@ -1,0 +1,37 @@
+<% type_label = case @devis_request.type_devis; when "syndic" then "Syndic de copropriété"; when "gestion_locative" then "Gestion locative"; when "transaction" then "Transaction immobilière"; end %>
+NOUVELLE DEMANDE DE DEVIS — <%= type_label %>
+========================
+
+Type : <%= type_label %>
+Nom : <%= @devis_request.nom %>
+Prénom : <%= @devis_request.prenom %>
+Email : <%= @devis_request.email %>
+Téléphone : <%= @devis_request.telephone %>
+<% if @devis_request.type_devis == "syndic" %>
+<% if @devis_request.qualite.present? %>Qualité : <%= @devis_request.qualite %>
+<% end %>Adresse copropriété : <%= @devis_request.adresse_copropriete %>
+Nombre de lots : <%= @devis_request.nombre_lots %>
+<% if @devis_request.date_ag.present? %>Date AG : <%= @devis_request.date_ag.strftime("%d/%m/%Y") %>
+<% end %><% if @devis_request.motif_devis.present? %>Motif : <%= @devis_request.motif_devis %>
+<% end %><% end %>
+<% if @devis_request.type_devis == "gestion_locative" %>
+Adresse du bien : <%= @devis_request.adresse_copropriete %>
+<% if @devis_request.type_bien.present? %>Type de bien : <%= @devis_request.type_bien %>
+<% end %><% if @devis_request.surface.present? %>Surface : <%= @devis_request.surface %>
+<% end %><% if @devis_request.loyer_estime.present? %>Loyer estimé : <%= @devis_request.loyer_estime %>
+<% end %><% if @devis_request.nombre_lots.present? %>Nombre de biens : <%= @devis_request.nombre_lots %>
+<% end %><% end %>
+<% if @devis_request.type_devis == "transaction" %>
+Adresse du bien : <%= @devis_request.adresse_copropriete %>
+<% if @devis_request.type_bien.present? %>Type de bien : <%= @devis_request.type_bien %>
+<% end %><% if @devis_request.surface.present? %>Surface : <%= @devis_request.surface %>
+<% end %><% if @devis_request.nombre_pieces.present? %>Nombre de pièces : <%= @devis_request.nombre_pieces %>
+<% end %><% if @devis_request.etage.present? %>Étage : <%= @devis_request.etage %>
+<% end %><% if @devis_request.prix_souhaite.present? %>Prix souhaité : <%= @devis_request.prix_souhaite %>
+<% end %><% end %>
+<% if @devis_request.message.present? %>
+Informations complémentaires :
+<%= @devis_request.message %>
+<% end %>
+
+Demande reçue le <%= @devis_request.created_at.strftime("%d/%m/%Y à %Hh%M") %>

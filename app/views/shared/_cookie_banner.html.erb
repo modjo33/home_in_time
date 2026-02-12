@@ -1,0 +1,16 @@
+<div data-controller="cookie-consent" data-cookie-consent-target="banner" class="hidden fixed bottom-0 left-0 right-0 z-50 bg-[#111827] border-t border-white/10 p-4 sm:p-6">
+  <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+    <p class="text-sm text-[#9ca3af] text-center sm:text-left">
+      Ce site utilise des cookies pour améliorer votre expérience. En continuant à naviguer, vous acceptez notre
+      <%= link_to "politique de cookies", mentions_legales_path, class: "text-[#c9a84c] hover:underline" %>.
+    </p>
+    <div class="flex items-center gap-3 flex-shrink-0">
+      <button data-action="click->cookie-consent#accept" class="btn-gold px-6 py-2 rounded-none text-xs tracking-widest uppercase">
+        Accepter
+      </button>
+      <button data-action="click->cookie-consent#refuse" class="border border-white/20 text-white/60 hover:text-white px-6 py-2 rounded-none text-xs tracking-widest uppercase transition-colors">
+        Refuser
+      </button>
+    </div>
+  </div>
+</div>

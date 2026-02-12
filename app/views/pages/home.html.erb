@@ -1,0 +1,233 @@
+<% content_for(:title, "Home In Time — Syndic de copropriété en Île-de-France | Réactivité & Faibles Honoraires") %>
+<% content_for(:description, "Cabinet de syndic traditionnel à Champigny-sur-Marne. Gestion de copropriété réactive, transparente et à tarifs compétitifs en Île-de-France et Val-de-Marne.") %>
+<%# ============================================================
+    1. HERO SECTION — 100vh, parallax, dark overlay
+    ============================================================ %>
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden" data-controller="parallax">
+  <%# Background with parallax %>
+  <div data-parallax-target="background" class="absolute inset-0 bg-gradient-to-b from-[#0a0a0a] via-[#111827] to-[#0a0a0a]"></div>
+
+  <%# Subtle grid pattern %>
+  <div class="absolute inset-0 opacity-[0.03]">
+    <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="hero-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+          <path d="M 60 0 L 0 0 0 60" fill="none" stroke="white" stroke-width="0.5"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#hero-grid)"/>
+    </svg>
+  </div>
+
+  <%# Gold decorative line %>
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-px h-32 bg-gradient-to-b from-transparent via-[#c9a84c]/40 to-transparent"></div>
+
+  <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-32 text-center">
+    <p class="reveal text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-8">Syndic de copropriété &bull; Gestion locative &bull; Transaction</p>
+    <h1 class="reveal font-display text-4xl sm:text-5xl lg:text-7xl text-white leading-tight">
+      Cabinet <span class="text-[#c9a84c]">Home In Time</span>
+    </h1>
+    <p class="reveal mt-6 text-lg sm:text-xl text-white/60 font-light max-w-2xl mx-auto">
+      Réactivité, Efficacité et Faibles Honoraires.
+    </p>
+    <div class="reveal mt-4 gold-line mx-auto"></div>
+    <div class="reveal mt-12">
+      <%= link_to devis_syndic_path, class: "btn-gold inline-flex items-center gap-3 px-10 py-4 rounded-none text-sm tracking-widest uppercase" do %>
+        Demandez une proposition gratuite
+        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      <% end %>
+    </div>
+  </div>
+
+  <%# Bottom fade %>
+  <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-[#0a0a0a] to-transparent"></div>
+</section>
+
+<%# ============================================================
+    2. SECTION "À PROPOS"
+    ============================================================ %>
+<section class="py-24 sm:py-32 bg-[#0a0a0a]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal max-w-3xl mx-auto text-center mb-16">
+      <p class="text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">À propos</p>
+      <h2 class="font-display text-3xl sm:text-4xl text-white">
+        Votre spécialiste en Ile-de-France en matière de gestion d'immeubles
+      </h2>
+      <div class="mt-6 gold-line mx-auto"></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 lg:gap-20">
+      <div class="reveal">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-10 h-10 border border-[#c9a84c]/30 flex items-center justify-center">
+            <svg class="h-5 w-5 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z"/>
+            </svg>
+          </div>
+          <h3 class="font-display text-xl text-white">Un cabinet de syndic engagé</h3>
+        </div>
+        <p class="text-[#9ca3af] leading-relaxed">
+          Home in Time est un cabinet de syndic traditionnel qui se distingue par son approche réactive et son engagement envers la satisfaction des copropriétaires. Forts d'une expérience solide dans le domaine de la gestion de copropriété en Ile-de-France, nous nous engageons à offrir des services de haute qualité et une relation personnalisée à chaque copropriété que nous gérons.
+        </p>
+      </div>
+
+      <div class="reveal">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-10 h-10 border border-[#c9a84c]/30 flex items-center justify-center">
+            <svg class="h-5 w-5 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/>
+            </svg>
+          </div>
+          <h3 class="font-display text-xl text-white">Notre approche de proximité</h3>
+        </div>
+        <p class="text-[#9ca3af] leading-relaxed">
+          À notre cabinet, nous croyons en l'importance d'une relation de confiance et de proximité avec nos copropriétaires. Nous nous engageons à être disponibles, accessibles et à l'écoute des besoins spécifiques de chaque copropriété que nous gérons. Notre équipe dédiée est là pour vous accompagner à chaque étape, que ce soit pour répondre à vos questions, résoudre des problématiques ou vous conseiller dans la gestion de votre copropriété.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ============================================================
+    3. SECTION "RÉDUCTION DES CHARGES"
+    ============================================================ %>
+<section class="py-24 sm:py-32 bg-[#111827]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal max-w-3xl mx-auto text-center mb-16">
+      <p class="text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Nos avantages</p>
+      <h2 class="font-display text-3xl sm:text-4xl text-white">
+        Prestations de qualité et réduction des charges
+      </h2>
+      <div class="mt-6 gold-line mx-auto"></div>
+      <p class="mt-8 text-[#9ca3af] text-lg leading-relaxed">
+        HOME IN TIME s'engage pleinement à prouver qu'un cabinet traditionnel, par opposition à un syndic en ligne, peut effectivement contribuer à réduire les dépenses réelles de la copropriété.
+      </p>
+    </div>
+
+    <div class="reveal max-w-2xl mx-auto mb-16">
+      <ul class="space-y-5">
+        <li class="flex items-start gap-4">
+          <div class="mt-1 w-5 h-px bg-[#c9a84c] flex-shrink-0"></div>
+          <span class="text-white/80">Des <strong class="text-white">honoraires de gestion forfaitaires</strong> à un tarif compétitif</span>
+        </li>
+        <li class="flex items-start gap-4">
+          <div class="mt-1 w-5 h-px bg-[#c9a84c] flex-shrink-0"></div>
+          <span class="text-white/80">Des <strong class="text-white">tarifs avantageux</strong> pour les prestations spécifiques</span>
+        </li>
+        <li class="flex items-start gap-4">
+          <div class="mt-1 w-5 h-px bg-[#c9a84c] flex-shrink-0"></div>
+          <span class="text-white/80">Jusqu'à <strong class="text-white">6 visites gratuites par an</strong> et par copropriété incluses dans le forfait</span>
+        </li>
+        <li class="flex items-start gap-4">
+          <div class="mt-1 w-5 h-px bg-[#c9a84c] flex-shrink-0"></div>
+          <span class="text-white/80"><strong class="text-white">Négociation des contrats en cours</strong> (assurance, maintenance, etc.)</span>
+        </li>
+        <li class="flex items-start gap-4">
+          <div class="mt-1 w-5 h-px bg-[#c9a84c] flex-shrink-0"></div>
+          <span class="text-white/80"><strong class="text-white">Mise en concurrence</strong> des prestataires de services</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="reveal flex flex-col sm:flex-row items-center justify-center gap-6">
+      <%= link_to prestations_syndic_path, class: "inline-flex items-center gap-3 border border-white/20 text-white hover:border-[#c9a84c] hover:text-[#c9a84c] px-8 py-4 rounded-none text-sm tracking-widest uppercase transition-colors duration-300" do %>
+        En savoir plus
+        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      <% end %>
+      <%= link_to devis_syndic_path, class: "btn-gold inline-flex items-center gap-3 px-8 py-4 rounded-none text-sm tracking-widest uppercase" do %>
+        Proposition de contrat en 48h
+        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<%# ============================================================
+    4. SECTION "NOTRE POLITIQUE" (3 cartes avec stagger)
+    ============================================================ %>
+<section class="py-24 sm:py-32 bg-[#0a0a0a]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal max-w-3xl mx-auto text-center mb-16">
+      <p class="text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Notre politique</p>
+      <h2 class="font-display text-3xl sm:text-4xl text-white">Les piliers de notre engagement</h2>
+      <div class="mt-6 gold-line mx-auto"></div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8 stagger">
+      <%# Carte Qualité %>
+      <div class="bg-[#111827] border border-white/5 p-10 text-center hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="w-14 h-14 border border-[#c9a84c]/30 flex items-center justify-center mx-auto mb-8">
+          <svg class="h-6 w-6 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z"/>
+          </svg>
+        </div>
+        <h3 class="font-display text-xl text-white mb-4">Qualité</h3>
+        <p class="text-[#9ca3af] leading-relaxed text-sm">
+          Notre priorité absolue est de fournir des services de la plus haute qualité. Nous vous garantissons de ne cesser que lorsque vous serez pleinement satisfait.
+        </p>
+      </div>
+
+      <%# Carte Efficacité %>
+      <div class="bg-[#111827] border border-white/5 p-10 text-center hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="w-14 h-14 border border-[#c9a84c]/30 flex items-center justify-center mx-auto mb-8">
+          <svg class="h-6 w-6 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/>
+          </svg>
+        </div>
+        <h3 class="font-display text-xl text-white mb-4">Efficacité</h3>
+        <p class="text-[#9ca3af] leading-relaxed text-sm">
+          Satisfait de l'efficacité de nos méthodes et de nos solutions, nous faisons en sorte de nous perfectionner en continu en vue de fournir les meilleures prestations possibles à nos clients.
+        </p>
+      </div>
+
+      <%# Carte Tarifs %>
+      <div class="bg-[#111827] border border-white/5 p-10 text-center hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="w-14 h-14 border border-[#c9a84c]/30 flex items-center justify-center mx-auto mb-8">
+          <svg class="h-6 w-6 text-[#c9a84c]" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          </svg>
+        </div>
+        <h3 class="font-display text-xl text-white mb-4">Tarifs attractifs</h3>
+        <p class="text-[#9ca3af] leading-relaxed text-sm">
+          Notre première priorité est de satisfaire nos clients. C'est pourquoi nous croyons en l'importance d'offrir des prix équitables et transparents, sans frais cachés ni charges supplémentaires.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ============================================================
+    5. SECTION "PARTENAIRES"
+    ============================================================ %>
+<section class="py-24 sm:py-32 bg-[#111827]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal text-center mb-16">
+      <p class="text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Partenaires</p>
+      <h2 class="font-display text-3xl sm:text-4xl text-white">Des partenaires de référence</h2>
+      <div class="mt-6 gold-line mx-auto"></div>
+    </div>
+    <div class="reveal flex flex-wrap items-center justify-center gap-10 sm:gap-16">
+      <% 5.times do %>
+        <div class="w-32 h-16 border border-white/10 flex items-center justify-center text-white/20 text-xs tracking-widest uppercase">
+          Logo
+        </div>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<%# ============================================================
+    6. CTA FINAL — Full-width gold band
+    ============================================================ %>
+<section class="reveal py-20 sm:py-24 bg-[#c9a84c]">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="font-display text-3xl sm:text-4xl text-[#0a0a0a]">Prêt à changer de syndic ?</h2>
+    <p class="mt-4 text-[#0a0a0a]/70 text-lg">
+      Obtenez une proposition de contrat personnalisée sous 48h, sans engagement.
+    </p>
+    <%= link_to devis_syndic_path, class: "mt-10 inline-flex items-center gap-3 bg-[#0a0a0a] text-white px-10 py-4 rounded-none text-sm tracking-widest uppercase hover:bg-[#111827] transition-colors duration-300" do %>
+      Demander une proposition gratuite
+      <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+    <% end %>
+  </div>
+</section>

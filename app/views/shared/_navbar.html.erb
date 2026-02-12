@@ -1,0 +1,83 @@
+<nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" data-controller="navbar">
+  <div data-navbar-target="bar" class="bg-transparent transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <%= link_to root_path, class: "flex items-center shrink-0" do %>
+          <span class="font-display text-xl tracking-[0.25em] text-white uppercase">Home In Time</span>
+        <% end %>
+
+        <div class="hidden lg:flex lg:items-center lg:space-x-8">
+          <%= link_to "Accueil", root_path, class: "text-white/80 hover:text-[#c9a84c] text-sm tracking-widest uppercase transition-colors duration-300" %>
+
+          <div class="relative" data-controller="dropdown" data-action="click@window->dropdown#hide">
+            <button data-action="click->dropdown#toggle" class="text-white/80 hover:text-[#c9a84c] text-sm tracking-widest uppercase transition-colors duration-300 inline-flex items-center gap-1">
+              Prestations
+              <svg class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div data-dropdown-target="menu" class="hidden absolute left-0 mt-3 w-56 bg-[#111827] border border-white/10 rounded-sm shadow-2xl">
+              <div class="py-2">
+                <%= link_to "Syndic de copropriété", prestations_syndic_path, class: "block px-5 py-2.5 text-sm text-white/70 hover:text-[#c9a84c] hover:bg-white/5 transition-colors" %>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative" data-controller="dropdown" data-action="click@window->dropdown#hide">
+            <button data-action="click->dropdown#toggle" class="text-white/80 hover:text-[#c9a84c] text-sm tracking-widest uppercase transition-colors duration-300 inline-flex items-center gap-1">
+              Devis
+              <svg class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div data-dropdown-target="menu" class="hidden absolute left-0 mt-3 w-56 bg-[#111827] border border-white/10 rounded-sm shadow-2xl">
+              <div class="py-2">
+                <%= link_to "Syndic de copropriété", devis_syndic_path, class: "block px-5 py-2.5 text-sm text-white/70 hover:text-[#c9a84c] hover:bg-white/5 transition-colors" %>
+                <%= link_to "Gestion locative", devis_gestion_locative_path, class: "block px-5 py-2.5 text-sm text-white/70 hover:text-[#c9a84c] hover:bg-white/5 transition-colors" %>
+                <%= link_to "Transaction", devis_transaction_path, class: "block px-5 py-2.5 text-sm text-white/70 hover:text-[#c9a84c] hover:bg-white/5 transition-colors" %>
+              </div>
+            </div>
+          </div>
+
+          <%= link_to "Nos Clients", clients_path, class: "text-white/80 hover:text-[#c9a84c] text-sm tracking-widest uppercase transition-colors duration-300" %>
+          <%= link_to "Contact", contact_path, class: "text-white/80 hover:text-[#c9a84c] text-sm tracking-widest uppercase transition-colors duration-300" %>
+        </div>
+
+        <button class="lg:hidden p-2" data-navbar-target="hamburger" data-action="click->navbar#toggleMobile">
+          <div class="w-6 flex flex-col gap-1.5">
+            <span class="hamburger-line block w-full h-0.5 bg-white origin-center"></span>
+            <span class="hamburger-line block w-full h-0.5 bg-white origin-center"></span>
+            <span class="hamburger-line block w-full h-0.5 bg-white origin-center"></span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div data-navbar-target="mobileMenu" class="hidden lg:hidden bg-[#0a0a0a]/98 backdrop-blur-md border-t border-white/10">
+    <div class="px-6 py-6 space-y-1">
+      <%= link_to "Accueil", root_path, class: "block text-white/80 hover:text-[#c9a84c] py-3 text-sm tracking-widest uppercase transition-colors", data: { action: "click->navbar#closeMobile" } %>
+
+      <div data-controller="dropdown">
+        <button data-action="click->dropdown#toggle" class="w-full text-left text-white/80 hover:text-[#c9a84c] py-3 text-sm tracking-widest uppercase transition-colors flex items-center justify-between">
+          Prestations
+          <svg class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div data-dropdown-target="menu" class="hidden pl-4 border-l border-[#c9a84c]/30">
+          <%= link_to "Syndic de copropriété", prestations_syndic_path, class: "block text-white/60 hover:text-[#c9a84c] py-2 text-sm transition-colors", data: { action: "click->navbar#closeMobile" } %>
+        </div>
+      </div>
+
+      <div data-controller="dropdown">
+        <button data-action="click->dropdown#toggle" class="w-full text-left text-white/80 hover:text-[#c9a84c] py-3 text-sm tracking-widest uppercase transition-colors flex items-center justify-between">
+          Devis
+          <svg class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+        </button>
+        <div data-dropdown-target="menu" class="hidden pl-4 border-l border-[#c9a84c]/30">
+          <%= link_to "Syndic de copropriété", devis_syndic_path, class: "block text-white/60 hover:text-[#c9a84c] py-2 text-sm transition-colors", data: { action: "click->navbar#closeMobile" } %>
+          <%= link_to "Gestion locative", devis_gestion_locative_path, class: "block text-white/60 hover:text-[#c9a84c] py-2 text-sm transition-colors", data: { action: "click->navbar#closeMobile" } %>
+          <%= link_to "Transaction", devis_transaction_path, class: "block text-white/60 hover:text-[#c9a84c] py-2 text-sm transition-colors", data: { action: "click->navbar#closeMobile" } %>
+        </div>
+      </div>
+
+      <%= link_to "Nos Clients", clients_path, class: "block text-white/80 hover:text-[#c9a84c] py-3 text-sm tracking-widest uppercase transition-colors", data: { action: "click->navbar#closeMobile" } %>
+      <%= link_to "Contact", contact_path, class: "block text-white/80 hover:text-[#c9a84c] py-3 text-sm tracking-widest uppercase transition-colors", data: { action: "click->navbar#closeMobile" } %>
+    </div>
+  </div>
+</nav>

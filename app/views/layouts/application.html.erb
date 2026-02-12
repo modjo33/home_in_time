@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr" class="h-full">
+  <head>
+    <title><%= content_for(:title) || "Home In Time — Syndic de copropriété en Île-de-France" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="<%= content_for(:description) || "Home In Time — Cabinet de syndic de copropriété, gestion locative et transaction immobilière en Île-de-France." %>">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Home In Time">
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <%# Open Graph %>
+    <meta property="og:title" content="<%= content_for(:og_title) || content_for(:title) || "Home In Time — Syndic de copropriété" %>">
+    <meta property="og:description" content="<%= content_for(:og_description) || content_for(:description) || "Cabinet de syndic de copropriété, gestion locative et transaction immobilière en Île-de-France." %>">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="<%= request.original_url %>">
+    <meta property="og:image" content="<%= content_for(:og_image).presence || "#{request.protocol}#{request.host_with_port}/og-default.png" %>">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Home In Time">
+
+    <%# Twitter Card %>
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="<%= content_for(:og_title) || content_for(:title) || "Home In Time — Syndic de copropriété" %>">
+    <meta name="twitter:description" content="<%= content_for(:og_description) || content_for(:description) || "Cabinet de syndic de copropriété en Île-de-France." %>">
+
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="/icon.png" type="image/png">
+    <link rel="apple-touch-icon" href="/icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="canonical" href="<%= request.original_url %>" />
+
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <body class="flex flex-col min-h-full bg-[#0a0a0a] font-[Inter,sans-serif] text-[#f5f5f5] antialiased" data-controller="scroll-reveal">
+    <%= render "shared/navbar" %>
+
+    <main class="flex-1">
+      <%= yield %>
+    </main>
+
+    <%= render "shared/footer" %>
+    <%= render "shared/cookie_banner" %>
+  </body>
+</html>

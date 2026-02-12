@@ -1,0 +1,218 @@
+<% content_for(:title, "Nos Clients & Résultats — Home In Time") %>
+<% content_for(:description, "Découvrez les économies réalisées dans nos copropriétés. Témoignages et exemples concrets de réduction de charges.") %>
+<%# ============================================================
+    1. HERO
+    ============================================================ %>
+<section class="relative pt-32 pb-20 bg-[#0a0a0a] overflow-hidden">
+  <div class="absolute inset-0 opacity-[0.03]">
+    <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="hero-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+          <path d="M 60 0 L 0 0 0 60" fill="none" stroke="white" stroke-width="0.5"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#hero-grid)"/>
+    </svg>
+  </div>
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-px h-20 bg-gradient-to-b from-transparent via-[#c9a84c]/40 to-transparent"></div>
+
+  <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <p class="reveal text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Références</p>
+    <h1 class="reveal font-display text-4xl sm:text-5xl text-white leading-tight">Nos Clients</h1>
+    <div class="reveal mt-6 gold-line mx-auto"></div>
+    <p class="reveal mt-6 text-lg text-white/60 font-light">Ils nous font confiance pour la gestion de leur copropriété</p>
+  </div>
+</section>
+
+<%# ============================================================
+    2. EXEMPLES DE RÉDUCTION DES CHARGES
+    ============================================================ %>
+<section class="py-24 sm:py-32 bg-[#111827]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal text-center mb-16">
+      <p class="text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Résultats</p>
+      <h2 class="font-display text-3xl sm:text-4xl text-white">Exemples de réduction des charges</h2>
+      <div class="mt-6 gold-line mx-auto"></div>
+      <p class="mt-6 text-[#9ca3af] max-w-2xl mx-auto">
+        Depuis notre création, nous avons accompagné nos copropriétés dans la maîtrise de leurs charges. Voici quelques exemples concrets.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 stagger">
+      <!-- À PERSONNALISER -->
+      <div class="bg-[#0a0a0a] border border-white/5 overflow-hidden hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="border-b border-white/5 px-6 py-5">
+          <h3 class="font-display text-white text-lg">Résidence Les Jardins</h3>
+          <p class="text-[#c9a84c] text-sm mt-1">Vincennes &mdash; 32 lots</p>
+        </div>
+        <div class="p-6">
+          <div class="flex items-baseline gap-3 mb-4">
+            <span class="font-display text-3xl text-[#c9a84c]">-18%</span>
+            <span class="text-[#9ca3af] text-sm">soit 4 200 &euro;/an</span>
+          </div>
+          <p class="text-[#9ca3af] text-sm leading-relaxed">
+            Renégociation du contrat d'assurance multirisque immeuble et mise en concurrence des prestataires d'entretien des parties communes.
+          </p>
+        </div>
+      </div>
+
+      <!-- À PERSONNALISER -->
+      <div class="bg-[#0a0a0a] border border-white/5 overflow-hidden hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="border-b border-white/5 px-6 py-5">
+          <h3 class="font-display text-white text-lg">Résidence Bellevue</h3>
+          <p class="text-[#c9a84c] text-sm mt-1">Champigny-sur-Marne &mdash; 48 lots</p>
+        </div>
+        <div class="p-6">
+          <div class="flex items-baseline gap-3 mb-4">
+            <span class="font-display text-3xl text-[#c9a84c]">-23%</span>
+            <span class="text-[#9ca3af] text-sm">soit 8 500 &euro;/an</span>
+          </div>
+          <p class="text-[#9ca3af] text-sm leading-relaxed">
+            Mise en concurrence du contrat d'ascenseur, renégociation de l'assurance et optimisation du contrat de nettoyage.
+          </p>
+        </div>
+      </div>
+
+      <!-- À PERSONNALISER -->
+      <div class="bg-[#0a0a0a] border border-white/5 overflow-hidden hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="border-b border-white/5 px-6 py-5">
+          <h3 class="font-display text-white text-lg">Le Clos des Lilas</h3>
+          <p class="text-[#c9a84c] text-sm mt-1">Saint-Maur-des-Fossés &mdash; 24 lots</p>
+        </div>
+        <div class="p-6">
+          <div class="flex items-baseline gap-3 mb-4">
+            <span class="font-display text-3xl text-[#c9a84c]">-15%</span>
+            <span class="text-[#9ca3af] text-sm">soit 2 800 &euro;/an</span>
+          </div>
+          <p class="text-[#9ca3af] text-sm leading-relaxed">
+            Renégociation des contrats d'énergie (électricité des communs, chauffage collectif) et changement de fournisseur.
+          </p>
+        </div>
+      </div>
+
+      <!-- À PERSONNALISER -->
+      <div class="bg-[#0a0a0a] border border-white/5 overflow-hidden hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="border-b border-white/5 px-6 py-5">
+          <h3 class="font-display text-white text-lg">Résidence du Parc</h3>
+          <p class="text-[#c9a84c] text-sm mt-1">Nogent-sur-Marne &mdash; 56 lots</p>
+        </div>
+        <div class="p-6">
+          <div class="flex items-baseline gap-3 mb-4">
+            <span class="font-display text-3xl text-[#c9a84c]">-21%</span>
+            <span class="text-[#9ca3af] text-sm">soit 12 400 &euro;/an</span>
+          </div>
+          <p class="text-[#9ca3af] text-sm leading-relaxed">
+            Audit complet des charges, mise en concurrence de l'ensemble des prestataires et renégociation du contrat de gardiennage.
+          </p>
+        </div>
+      </div>
+
+      <!-- À PERSONNALISER -->
+      <div class="bg-[#0a0a0a] border border-white/5 overflow-hidden hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="border-b border-white/5 px-6 py-5">
+          <h3 class="font-display text-white text-lg">Les Terrasses de Marne</h3>
+          <p class="text-[#c9a84c] text-sm mt-1">Joinville-le-Pont &mdash; 18 lots</p>
+        </div>
+        <div class="p-6">
+          <div class="flex items-baseline gap-3 mb-4">
+            <span class="font-display text-3xl text-[#c9a84c]">-12%</span>
+            <span class="text-[#9ca3af] text-sm">soit 1 600 &euro;/an</span>
+          </div>
+          <p class="text-[#9ca3af] text-sm leading-relaxed">
+            Changement de syndic avec réduction immédiate des honoraires de gestion et renégociation de l'assurance immeuble.
+          </p>
+        </div>
+      </div>
+
+      <!-- À PERSONNALISER -->
+      <div class="bg-[#0a0a0a] border border-white/5 overflow-hidden hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <div class="border-b border-white/5 px-6 py-5">
+          <h3 class="font-display text-white text-lg">Villa Eugénie</h3>
+          <p class="text-[#c9a84c] text-sm mt-1">Fontenay-sous-Bois &mdash; 36 lots</p>
+        </div>
+        <div class="p-6">
+          <div class="flex items-baseline gap-3 mb-4">
+            <span class="font-display text-3xl text-[#c9a84c]">-19%</span>
+            <span class="text-[#9ca3af] text-sm">soit 6 100 &euro;/an</span>
+          </div>
+          <p class="text-[#9ca3af] text-sm leading-relaxed">
+            Accompagnement rénovation énergétique (isolation combles), obtention de subventions et mise en concurrence des entreprises de travaux.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ============================================================
+    3. TÉMOIGNAGES
+    ============================================================ %>
+<section class="py-24 sm:py-32 bg-[#0a0a0a]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="reveal text-center mb-16">
+      <p class="text-[#c9a84c] text-xs tracking-[0.3em] uppercase mb-4">Témoignages</p>
+      <h2 class="font-display text-3xl sm:text-4xl text-white">Ce que disent nos clients</h2>
+      <div class="mt-6 gold-line mx-auto"></div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8 stagger">
+      <!-- À PERSONNALISER -->
+      <div class="bg-[#111827] border border-white/5 p-8 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <svg class="h-8 w-8 text-[#c9a84c]/40 mb-6" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+        </svg>
+        <p class="text-[#9ca3af] leading-relaxed mb-8 text-sm">
+          Depuis que Home In Time gère notre copropriété, nous avons constaté une vraie différence. Les charges ont baissé de manière significative et la communication est transparente. Je recommande vivement.
+        </p>
+        <div class="border-t border-white/5 pt-6">
+          <p class="font-display text-white">Marie D.</p>
+          <p class="text-sm text-[#9ca3af]">Copropriétaire à Vincennes</p>
+        </div>
+      </div>
+
+      <!-- À PERSONNALISER -->
+      <div class="bg-[#111827] border border-white/5 p-8 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <svg class="h-8 w-8 text-[#c9a84c]/40 mb-6" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+        </svg>
+        <p class="text-[#9ca3af] leading-relaxed mb-8 text-sm">
+          Une équipe réactive et à l'écoute. Chaque demande est traitée rapidement et on sent un vrai professionnalisme. Le suivi des travaux dans notre résidence a été exemplaire.
+        </p>
+        <div class="border-t border-white/5 pt-6">
+          <p class="font-display text-white">Philippe R.</p>
+          <p class="text-sm text-[#9ca3af]">Président du conseil syndical, Champigny-sur-Marne</p>
+        </div>
+      </div>
+
+      <!-- À PERSONNALISER -->
+      <div class="bg-[#111827] border border-white/5 p-8 hover:border-[#c9a84c]/30 transition-colors duration-500">
+        <svg class="h-8 w-8 text-[#c9a84c]/40 mb-6" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+        </svg>
+        <p class="text-[#9ca3af] leading-relaxed mb-8 text-sm">
+          Nous avons changé de syndic il y a un an et le résultat est sans appel : des honoraires plus bas, une gestion plus rigoureuse et surtout une disponibilité que nous n'avions jamais connue auparavant.
+        </p>
+        <div class="border-t border-white/5 pt-6">
+          <p class="font-display text-white">Samira B.</p>
+          <p class="text-sm text-[#9ca3af]">Copropriétaire à Saint-Maur-des-Fossés</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<%# ============================================================
+    4. CTA
+    ============================================================ %>
+<section class="reveal py-20 sm:py-24 bg-[#c9a84c]">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <h2 class="font-display text-3xl sm:text-4xl text-[#0a0a0a]">Vous aussi, faites des économies sur vos charges</h2>
+    <p class="mt-4 text-[#0a0a0a]/70 text-lg">
+      Demandez une proposition de contrat de syndic gratuite et sans engagement.
+    </p>
+    <%= link_to devis_syndic_path, class: "mt-10 inline-flex items-center gap-3 bg-[#0a0a0a] text-white px-10 py-4 rounded-none text-sm tracking-widest uppercase hover:bg-[#111827] transition-colors duration-300" do %>
+      Demander un devis gratuit
+      <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+    <% end %>
+  </div>
+</section>

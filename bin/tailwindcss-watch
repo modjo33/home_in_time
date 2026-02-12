@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Polling-based Tailwind CSS watcher for environments without watchman.
+# Rebuilds when any .erb, .rb, .css, or .js file changes.
+
+set -e
+
+WATCH_DIRS="app/views app/helpers app/javascript app/assets/tailwind"
+INTERVAL=2
+
+echo "Tailwind CSS polling watcher started (${INTERVAL}s interval)"
+
+# Initial build
+bin/rails tailwindcss:build 2>&1
+
+LAST_HASH=""
+
+while true; do
+  HASH=$(find $WATCH_DIRS -type f \( -name "*.erb" -o -name "*.rb" -o -name "*.css" -o -name "*.js" \) -exec stat -c '%Y %n' {} + 2>/dev/null | sort | md5sum)
+
+  if [ "$HASH" != "$LAST_HASH" ] && [ -n "$LAST_HASH" ]; then
+    echo "Changes detected, rebuilding..."
+    bin/rails tailwindcss:build 2>&1
+  fi
+
+  LAST_HASH="$HASH"
+  sleep $INTERVAL
+done

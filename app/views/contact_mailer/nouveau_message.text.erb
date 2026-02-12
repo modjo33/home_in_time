@@ -1,0 +1,12 @@
+NOUVEAU MESSAGE DE CONTACT
+==========================
+
+Nom : <%= @contact_message.nom %>
+Email : <%= @contact_message.email %>
+<% if @contact_message.telephone.present? %>Téléphone : <%= @contact_message.telephone %>
+<% end %><% if @contact_message.sujet.present? %>Sujet : <%= @contact_message.sujet %>
+<% end %>
+Message :
+<%= @contact_message.message %>
+
+Message reçu le <%= @contact_message.created_at.strftime("%d/%m/%Y à %Hh%M") %>
